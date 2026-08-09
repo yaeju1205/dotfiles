@@ -11,7 +11,6 @@
 
     kitty
 
-    firefox
     vesktop
     nextcloud-client
   ];
