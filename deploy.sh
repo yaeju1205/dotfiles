@@ -1,22 +1,28 @@
 #!/bin/sh
-# Symlink everything listed in MANIFEST from this repo into $HOME.
-# Safe to re-run: existing non-symlink targets are moved aside first.
+
 set -eu
-REPO="$(cd "$(dirname "$0")" && pwd)"
-while IFS= read -r path; do
-    [ -n "$path" ] || continue
-    src="$REPO/$path"
-    dst="$HOME/$path"
-    if [ "$(readlink "$dst" 2>/dev/null || true)" = "$src" ]; then
-        echo "ok      $path"
-        continue
+
+repo=$(cd "$(dirname "$0")" && pwd)
+
+link() {
+    target="$HOME/$1"
+
+    if [ -L "$target" ]; then
+        rm "$target"
     fi
-    if [ -e "$dst" ] || [ -L "$dst" ]; then
-        bak="$dst.bak.$(date +%Y%m%d%H%M%S)"
-        mv "$dst" "$bak"
-        echo "moved   $dst -> $bak"
+
+    if [ -e "$target" ]; then
+        mv "$target" "$target.bak"
     fi
-    mkdir -p "$(dirname "$dst")"
-    ln -s "$src" "$dst"
-    echo "linked  $path"
-done < "$REPO/MANIFEST"
+
+    mkdir -p "$(dirname "$target")"
+    ln -s "$repo/$1" "$target"
+    echo "linked $1"
+}
+
+link .config/i3
+link .config/i3status
+link .config/kitty
+link .config/picom
+link .config/fish
+link .fehbg
