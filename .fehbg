@@ -1,0 +1,2 @@
+#!/bin/sh
+feh --no-fehbg --bg-fill '/home/yaejuyaeju/.config/i3/wallpaper.png' 

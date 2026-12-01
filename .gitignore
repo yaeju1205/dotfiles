@@ -1,0 +1,3 @@
+*.bak
+*.bak.*
+.config/fish/fish_variables
