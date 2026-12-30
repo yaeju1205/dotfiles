@@ -69,16 +69,11 @@ organized into scrolling columns rather than a static grid.
 
 ## Installation
 
-### Via nixos-config (recommended)
-
-This repository is included as a flake input in
-[`yaeju1205/nixos-config`](https://github.com/yaeju1205/nixos-config)
-(`flake = false`) and linked to `~/.config/hypr` through `xdg.configFile`.
-
-### Standalone
+This folder lives in the dotfiles repository at `.config/hypr`. Link it into
+place from the dotfiles checkout:
 
 ```bash
-git clone https://github.com/yaeju1205/hypr-config ~/.config/hypr
+ln -s "$PWD/.config/hypr" ~/.config/hypr
 ```
 
 Then restart Hyprland so it picks up `hyprland.lua`.
@@ -97,4 +92,4 @@ completions and diagnostics while editing.
 
 - Hyprland with **Lua configuration support** (the `hl.*` API)
 - `kitty`, `xdg-open`, `wpctl`, `brightnessctl`, `playerctl` — see the
-  `nixos-config` package lists
+  package lists in `nixos/`

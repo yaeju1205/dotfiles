@@ -43,7 +43,7 @@ This repository manages my user environment with standalone Home Manager:
 
 ## Features
 
-- **Hyprland** — managed through the [Caelestia Shell](https://github.com/caelestia-dots/shell) home-manager module, with keybinds/settings pulled from [`hypr-config`](https://github.com/yaeju1205/hypr-config)
+- **Hyprland** — managed through the [Caelestia Shell](https://github.com/caelestia-dots/shell) home-manager module, with keybinds/settings pulled from [`.config/hypr`](../.config/hypr)
 - **Neovim** — configuration from the separate [`nvim-config`](https://github.com/yaeju1205/nvim-config) repository
 - **OBS Studio** — declarative plugins: `wlrobs` (Wayland capture), background removal, PipeWire audio capture
 - **File manager** — Nemo with file-roller integration, registered as the default via `xdg.mimeApps`
@@ -74,5 +74,6 @@ The repo ships with an `.envrc` (`use flake`) for direnv users.
 ## Related
 
 - [nvim-config](https://github.com/yaeju1205/nvim-config) — Neovim configuration
-- [hypr-config](https://github.com/yaeju1205/hypr-config) — Hyprland configuration
+- [.config/hypr](../.config/hypr) — Hyprland configuration
+- [.config/quickshell](../.config/quickshell) — Quickshell configuration
 - [caelestia-dots/shell](https://github.com/caelestia-dots/shell) — Wayland shell used with Hyprland
