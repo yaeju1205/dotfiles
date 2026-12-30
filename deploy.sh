@@ -25,4 +25,6 @@ link .config/i3status
 link .config/kitty
 link .config/picom
 link .config/fish
+link .config/hypr
+link .config/quickshell
 link .fehbg
