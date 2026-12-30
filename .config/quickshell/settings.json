@@ -1,0 +1,17 @@
+{
+    "barHeight": 30,
+    "barMargin": 10,
+    "idleDimEnabled": true,
+    "idleDimOpacity": 0.95,
+    "idleTimeoutSeconds": 180,
+    "launcherHeight": 420,
+    "launcherWidth": 420,
+    "openWindowsCurrentWorkspaceOnly": true,
+    "radius": 0,
+    "showActiveWindow": false,
+    "showClock": true,
+    "showBattery": true,
+    "showOpenWindows": true,
+    "showTray": true,
+    "showVolume": true
+}
